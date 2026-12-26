@@ -1,0 +1,19 @@
+# Aleksandar Dimitrov
+
+> Full-stack developer in Sofia, Bulgaria. Works at Industria Technology with Angular and Strapi. Also builds browser extensions, games, AI agents and Shopify apps.
+
+- [Portfolio](https://alexdim06.github.io/Alexdim06/)
+- [CV](https://alexdim06.github.io/Alexdim06/resume/)
+- [GitHub](https://github.com/Alexdim06)
+- [LinkedIn](https://www.linkedin.com/in/aleksandar-dimitrov-web/)
+
+## Projects
+
+- [Ultimate Video Enhancer](https://systemaweb.com/): browser extension for Chrome, Firefox and Edge. Sets video speed from 0.1x to 16x, boosts volume up to 600% and saves settings for each site. [How it is built](https://alexdim06.github.io/Alexdim06/projects/uve/).
+- [Beat 281](https://alexdim06.github.io/beat-281/): 90-second reaction game in one offline HTML file, with 214 automated checks. TypeScript, Canvas, Web Audio. [Code](https://github.com/Alexdim06/beat-281).
+- [Open Docent](https://open-docent.open-docent.workers.dev): AI agents turn a lesson description into an exhibition from three open museum collections. JavaScript, three.js, Cloudflare. [Code](https://github.com/Alexdim06/open-docent).
+- [Strange Room](https://youtu.be/yYtdUGZ8NPg): memory palace app for PICO headsets with 63 original 3D models. Kotlin, Jetpack Compose, PICO Spatial SDK. [Code](https://github.com/Alexdim06/loci-pico).
+- [PackTune](https://packtune.systemaweb.com/): Shopify app that picks the right box and shows a 3D packing preview.
+- [NestSyncFlow](https://alexdim06.github.io/Alexdim06/projects/nestsyncflow/): private real-time workflow platform. React, Express, PostgreSQL, WebSocket.
+
+Beat 281, Open Docent and Strange Room were built by directing AI coding agents and checking their work with tests, measurements and independent reviews.
