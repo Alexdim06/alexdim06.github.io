@@ -6,6 +6,8 @@
 - [CV](https://alexdim06.github.io/Alexdim06/resume/)
 - [GitHub](https://github.com/Alexdim06)
 - [LinkedIn](https://www.linkedin.com/in/aleksandar-dimitrov-web/)
+- [Devpost](https://devpost.com/Alexdim06)
+- [Instagram](https://www.instagram.com/alex_dim__/)
 
 ## Projects
 
@@ -15,5 +17,6 @@
 - [Strange Room](https://youtu.be/yYtdUGZ8NPg): memory palace app for PICO headsets with 63 original 3D models. Kotlin, Jetpack Compose, PICO Spatial SDK. [Code](https://github.com/Alexdim06/loci-pico). [How it is built](https://alexdim06.github.io/Alexdim06/projects/strange-room/).
 - [PackTune](https://packtune.systemaweb.com/): Shopify app that picks the right box and shows a 3D packing preview. [How it is built](https://alexdim06.github.io/Alexdim06/projects/packtune/).
 - [NestSyncFlow](https://alexdim06.github.io/Alexdim06/projects/nestsyncflow/): private real-time workflow platform. React, Express, PostgreSQL, WebSocket.
+- Smaller public projects: [emergency voice agent for plumbers](https://github.com/Alexdim06/plumbing-dispatch-voice-agent) (in progress), [Game of Life](https://github.com/Alexdim06/Conway-s-game-random-and-input), [coin detector](https://github.com/Alexdim06/Coin-detector), [2048](https://github.com/Alexdim06/Game_2048).
 
-Beat 281, Open Docent and Strange Room were built by directing AI coding agents and checking their work with tests, measurements and independent reviews.
+Beat 281, Open Docent and Strange Room are 2026 hackathon entries. They were built by directing AI coding agents and checking their work with tests, measurements and independent reviews.
