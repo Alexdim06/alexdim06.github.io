@@ -40,5 +40,21 @@
     <a href="https://alexdim06.github.io/Alexdim06/">Portfolio</a>
     <a href="https://alexdim06.github.io/beat-281/">Can you beat 281 ms? Play</a>
   </main>
+  <script>
+    // One printed address for everyone, so the page follows the phone's language.
+    if (navigator.language.startsWith("bg")) {
+      document.documentElement.lang = "bg";
+      const texts = {
+        h1: "Александър Димитров",
+        p: "Full-stack разработчик в София. Правя разширения за браузър, игри и AI агенти.",
+        'a[href$=".vcf"]': "Запази контакта ми",
+        'a[href^="mailto"]': "Пиши ми",
+        'a[href$="/Alexdim06/"]': "Моите проекти",
+        'a[href$="/beat-281/"]': "По-бързо от 281 ms? Играй"
+      };
+      for (const [selector, text] of Object.entries(texts)) document.querySelector(selector).textContent = text;
+      document.querySelector('a[href$="/Alexdim06/"]').href += "bg/";
+    }
+  </script>
 </body>
 </html>
