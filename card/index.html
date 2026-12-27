@@ -8,53 +8,76 @@
   <meta property="og:title" content="Aleksandar Dimitrov, full-stack developer">
   <meta property="og:image" content="https://alexdim06.github.io/Alexdim06/assets/og.jpg">
   <link rel="icon" href="/Alexdim06/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="me.webp" as="image">
   <title>Aleksandar Dimitrov: contact card</title>
   <style>
     * { box-sizing: border-box; margin: 0; }
-    body { min-height: 100svh; padding: 28px 20px; border-top: 4px solid #c8ff47; background: radial-gradient(90% 50% at 80% 0, #c8ff4722, transparent) #0b0d0c; color: #f3f1e9; font: 500 17px/1.45 system-ui, sans-serif; }
-    main { display: grid; gap: 12px; max-width: 420px; margin: auto; }
-    img { border: 1px solid #f3f1e933; }
-    h1 { margin-top: 10px; font-size: 40px; letter-spacing: -.045em; line-height: 1.05; }
-    p { margin-bottom: 14px; color: #b9bab3; }
-    a { display: flex; min-height: 54px; align-items: center; padding: 0 18px; border: 1px solid #f3f1e933; color: inherit; font-weight: 650; text-decoration: none; }
-    a:first-of-type { border-color: #c8ff47; background: #c8ff47; color: #0b0d0c; }
-    a:last-of-type { margin-top: 14px; border-color: #c8ff4766; color: #c8ff47; }
-    .social { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .social a, .social a:first-of-type, .social a:last-of-type { margin: 0; border-color: #f3f1e933; background: none; color: inherit; }
+    body { background: #0b0d0c; color: #f3f1e9; font: 500 17px/1.45 system-ui, sans-serif; }
+    main { max-width: 460px; margin: auto; }
+    .hero { position: relative; height: clamp(300px, 54svh, 500px); overflow: hidden; }
+    .shader { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero img { position: absolute; right: 0; bottom: 0; width: auto; height: 97%; animation: rise .7s cubic-bezier(.2, .8, .2, 1) backwards; }
+    .hero::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, #0b0d0c 96%); content: ""; }
+    /* Rings leave the top edge, where the phone touches the card. */
+    .tap i { position: absolute; top: 0; left: 50%; width: 1100px; aspect-ratio: 1; margin: -550px; border: 3px solid #c8ff47; border-radius: 50%; opacity: 0; animation: ring 1.1s ease-out; }
+    .tap i:nth-child(2) { animation-delay: .14s; }
+    .tap i:nth-child(3) { animation-delay: .28s; }
+    h1 { position: absolute; z-index: 1; bottom: 10px; left: 20px; font-size: clamp(44px, 14.5vw, 64px); font-weight: 800; letter-spacing: -.055em; line-height: .95; }
+    .links { display: grid; gap: 10px; padding: 4px 20px 28px; }
+    p { margin-bottom: 6px; color: #b9bab3; }
+    a { display: flex; min-height: 54px; align-items: center; justify-content: space-between; padding: 0 18px; border: 1px solid #f3f1e933; color: inherit; font-weight: 650; text-decoration: none; }
+    a:active { background: #f3f1e91a; }
+    .save { min-height: 62px; border-color: #c8ff47; background: #c8ff47; color: #0b0d0c; font-size: 19px; }
+    .save:active { background: #b3ea35; }
+    .game { border-color: #c8ff4766; color: #c8ff47; }
+    .social { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     a:focus-visible { outline: 3px solid #f3f1e9; outline-offset: 3px; }
+    @keyframes rise { from { opacity: 0; transform: translateY(40px); } }
+    @keyframes ring { from { opacity: .9; transform: scale(.05); } to { opacity: 0; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .hero img, .tap i { animation: none; } }
   </style>
 </head>
 <body>
   <main>
-    <img src="photo.webp" width="120" height="120" alt="Aleksandar Dimitrov">
-    <h1>Aleksandar Dimitrov</h1>
-    <p>Full-stack developer in Sofia. I build browser extensions, games and AI agents.</p>
-    <a href="aleksandar-dimitrov.vcf">Save my contact</a>
-    <a href="mailto:alex.06dimitrov@gmail.com">Email me</a>
-    <div class="social">
-      <a href="https://www.linkedin.com/in/aleksandar-dimitrov-web/">LinkedIn</a>
-      <a href="https://github.com/Alexdim06">GitHub</a>
-      <a href="https://devpost.com/Alexdim06">Devpost</a>
-      <a href="https://www.instagram.com/alex_dim__/">Instagram</a>
+    <div class="hero">
+      <img src="me.webp" width="720" height="880" alt="">
+      <div class="tap" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h1>Aleksandar<br>Dimitrov</h1>
     </div>
-    <a href="https://alexdim06.github.io/Alexdim06/">Portfolio</a>
-    <a href="https://alexdim06.github.io/beat-281/">Can you beat 281 ms? Play</a>
+    <div class="links">
+      <p>Full-stack developer in Sofia. I build browser extensions, games and AI agents.</p>
+      <a class="save" href="aleksandar-dimitrov.vcf">Save my contact</a>
+      <a class="game" href="/Alexdim06/#beat-281">Can you beat 281 ms?</a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/aleksandar-dimitrov-web/">LinkedIn</a>
+        <a href="https://github.com/Alexdim06">GitHub</a>
+        <a href="https://devpost.com/Alexdim06">Devpost</a>
+        <a href="https://www.instagram.com/alex_dim__/">Instagram</a>
+      </div>
+      <a class="work" href="/Alexdim06/">See my work</a>
+      <a class="mail" href="mailto:alex.06dimitrov@gmail.com">Email me</a>
+    </div>
   </main>
   <script>
     // One printed address for everyone, so the page follows the phone's language.
     if (navigator.language.startsWith("bg")) {
       document.documentElement.lang = "bg";
       const texts = {
-        h1: "Александър Димитров",
+        h1: "Александър\nДимитров",
         p: "Full-stack разработчик в София. Правя разширения за браузър, игри и AI агенти.",
-        'a[href$=".vcf"]': "Запази контакта ми",
-        'a[href^="mailto"]': "Пиши ми",
-        'a[href$="/Alexdim06/"]': "Моите проекти",
-        'a[href$="/beat-281/"]': "По-бързо от 281 ms? Играй"
+        ".save": "Запази контакта ми",
+        ".game": "Реагираш ли за 281 ms?",
+        ".work": "Виж проектите ми",
+        ".mail": "Пиши ми"
       };
-      for (const [selector, text] of Object.entries(texts)) document.querySelector(selector).textContent = text;
-      document.querySelector('a[href$="/Alexdim06/"]').href += "bg/";
+      for (const [selector, text] of Object.entries(texts)) document.querySelector(selector).innerText = text;
+      document.querySelector(".game").href = "/Alexdim06/bg/#beat-281";
+      document.querySelector(".work").href = "/Alexdim06/bg/";
     }
+    // Used by the portfolio's effects.js, which draws the live lines behind the portrait.
+    const prefersReducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const hasFinePointer = matchMedia("(pointer: fine)").matches;
   </script>
+  <script src="/Alexdim06/effects.js"></script>
 </body>
 </html>
